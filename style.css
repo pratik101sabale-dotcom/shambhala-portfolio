@@ -1,3 +1,4 @@
+html,body{overflow-x:hidden}.hero{overflow:hidden}
 :root{
   --bg:#05070d;--bg2:#0b0f1a;--fg:#e8eef7;--mute:#8a95a8;
   --c1:#00d084;--c2:#0693e3;--c3:#9b51e0;
